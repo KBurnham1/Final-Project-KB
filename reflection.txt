@@ -1,0 +1,10 @@
+Reflection
+
+I learned quite a bit throughout the semester with all of the more advanced aspects of Python. This program is just those things, but more flushed out and used 
+in a practical way. The dictionaries would have taken a whole lot more time without AI, which was used. It got all of the information right, which surprised me. 
+It got the information from the official wikis, which I suppose makes things easier. Still, I was surprised. I checked and the information checks out.
+
+This would have been useful for some previous projects like the Elite Dangerous tool I made for previous classes. Obtaining all of that bulk information and organizing
+it is a good use for AI. You should always double check to make sure things are right though, as it can get things wrong. You can ask the AI to fix certain problems, too.
+Overall, Python is a fun language and is relatively easy to understand. However, this will likely not be the profession I go into. I will likely be going into more of the
+Technician field, going out and fixing tech related stuff for clients. I will consider using Python again for other personal projects though, of course.
